@@ -1,0 +1,6 @@
+{
+  "name": "Shanti Dental Clinic Automation",
+  "description": "Multi-branch clinic operations, OPD scheduling, and automated patient follow-up platform for Shanti Dental Clinic & Implant Center, Ahmedabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
